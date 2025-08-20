@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Weddings Planner</title>
+<style>
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global Styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff8f6;
+}
+
+/* Header */
+header {
+  background: #d6336c;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-family: 'Georgia', serif;
+}
+
+header p {
+  font-size: 1.1rem;
+}
+
+/* Hero Section */
+.hero {
+  background: url('https://tse2.mm.bing.net/th/id/OIP.F7ljfzMmXvHMbRDcHsT4KAHaEo?pid=Api&P=0&h=180') center/cover no-repeat;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  background: rgba(0,0,0,0.5);
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+/* Services */
+.services {
+  padding: 2rem;
+  background: #fff;
+}
+
+.services h2 {
+  text-align: center;
+  color: #d6336c;
+  margin-bottom: 1.5rem;
+}
+
+.service-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.service {
+  background: #ffe6ec;
+  padding: 1rem;
+  flex: 1 1 250px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.service img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Gallery */
+.gallery {
+  padding: 2rem;
+  background: #fff8f6;
+}
+
+.gallery h2 {
+  text-align: center;
+  color: #d6336c;
+  margin-bottom: 1.5rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 1rem;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 2rem;
+  background: #fff;
+}
+
+.testimonials h2 {
+  text-align: center;
+  color: #d6336c;
+  margin-bottom: 1.5rem;
+}
+
+.testimonial {
+  background: #ffe6ec;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+
+/* Contact */
+.contact {
+  padding: 2rem;
+  background: #fff8f6;
+}
+
+.contact h2 {
+  text-align: center;
+  color: #d6336c;
+  margin-bottom: 1.5rem;
+}
+
+.contact form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact input, .contact textarea {
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact button {
+  background: #d6336c;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #b52b59;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Dream Weddings Planner</h1>
+  <p>Making Your Special Day Perfect</p>
+</header>
+
+<section class="hero">
+  <h2>Your Love Story, Our Masterpiece</h2>
+</section>
+
+<section class="services">
+  <h2>Our Services</h2>
+  <div class="service-list">
+    <div class="service">
+      <img src="https://i1.wp.com/www.meltingflowers.com/blogs/wp-content/uploads/2017/04/2.jpg?resize=1151%2C768&ssl=1" alt="Decor">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.qmYnzsNFIxuMxpc2ws-oUQHaE9?pid=Api&P=0&h=180" alt="Decor">
+                  <img src="https://tse4.mm.bing.net/th/id/OIP.Wl09z1L42IYDjTN41ZslFgHaEc?pid=Api&P=0&h=180" alt="Decor">
+
+      <h3>Wedding Decoration</h3>
+      <p>Beautiful themes and floral arrangements.</p>
+    </div>
+    <div class="service">
+      <img src="https://static.toiimg.com/photo/62103724.cms" alt="Photography">
+       <img src="https://tse1.mm.bing.net/th/id/OIP.AVjqKGJ-pJzha87sK3DULQHaE2?pid=Api&P=0&h=180" alt="Photography">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.0IGBUrsYxXqjFMns1URtIwHaE8?pid=Api&P=0&h=180" alt="Photography">
+      <h3>Photography</h3>
+      <p>Capturing moments that last forever.</p>
+    </div>
+    <div class="service">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.LtADEaMEDlj3AK9xodt6HQHaE8?pid=Api&P=0&h=180" alt="Catering">
+       <img src="https://static.wixstatic.com/media/3b1925_00ef6a962c3f41ec9039afa06a9005ae~mv2.jpeg/v1/fill/w_2500,h_1666,al_c/3b1925_00ef6a962c3f41ec9039afa06a9005ae~mv2.jpeg" alt="Catering">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.Uwg4vcaHP9HGXWjTx9jtaQHaGW?pid=Api&P=0&h=180" alt="Catering">
+      <h3>Catering</h3>
+      <p>Delicious menus tailored to your taste.</p>
+    </div>
+  </div>
+</section>
+
+<section class="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery-grid">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.1woo7I7JPq0RpuZviPkAjAHaEK?pid=Api&P=0&h=180" alt="">
+    <img src="https://hindupad.com/wp-content/uploads/2015/09/Manjalpur-Na-Raja-Ganpati-2015-Vadodara-15-no-watermark.jpg" alt="">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.G95Wu2exKBBU7r9g6jtPCwHaE0?pid=Api&P=0&h=180" alt="">
+    <img src="https://tse1.mm.bing.net/th/id/OIP.-F3VdbNeLmEUZAkt6FMBigHaE9?pid=Api&P=0&h=180" alt="">
+  </div>
+</section>
+
+<section class="testimonials">
+  <h2>What Our Clients Say</h2>
+  <div class="testimonial">
+    <p>"They made our wedding magical! Everything was perfect." - A & R</p>
+  </div>
+  <div class="testimonial">
+    <p>"The decorations were stunning and the food was amazing." - S & K</p>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<script>
+// Simple contact form validation
+document.querySelector("form").addEventListener("submit", function(e){
+  e.preventDefault();
+  alert("Thank you for contacting Dream Weddings Planner! We will get back to you soon.");
+});
+</script>
+
+</body>
+</html>
